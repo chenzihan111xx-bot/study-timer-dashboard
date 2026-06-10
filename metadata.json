@@ -1,0 +1,8 @@
+{
+  "name": "Study Timer Dashboard",
+  "description": "An iOS/visionOS-inspired study timer dashboard featuring glassmorphic design and granular local stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
